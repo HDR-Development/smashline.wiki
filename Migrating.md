@@ -18,6 +18,8 @@ Guide:
 | [OPFF Code](## "Once per fighter frame") | :white_check_mark: | :white_check_mark: |
 | Init/Reset Callbacks | :white_check_mark: | :white_check_mark: |
 | ACMD Language Macro | :white_check_mark: | :x: |
+| Adding ACMD to weapons without it | :x: | :white_check_mark: |
+| Adding Status to weapons without it | :x: | :white_check_mark: |
 | `call_original` in ACMD/Status | :white_check_mark: | :x: |
 | Article/Weapon Cloning | :x: | :white_check_mark: |
 | Adding new param objects to `vl.prc` | :x: | :white_check_mark: |

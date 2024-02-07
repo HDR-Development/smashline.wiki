@@ -11,7 +11,7 @@ Guide:
 
 | Feature Name | Smashline 1 | Smashline 2 |
 |-|-|-|
-| Plugin Hot Reloading | :white_check_mark: | :paperclip: |
+| Plugin Hot Reloading | :white_check_mark: | :white_check_mark: |
 | Priority-based script replacement | :white_check_mark: | :paperclip: |
 | ACMD Asset Format | :x: | :white_check_mark: |
 | ACMD Function Replacements | :white_check_mark: | :white_check_mark: |

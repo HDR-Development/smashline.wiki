@@ -141,8 +141,9 @@ Migration:
 3. Install with:
 ```rs
 Agent::new("mario")
-    .on_init(init_callback)
+    .on_start(init_callback)
     .on_start(reset_callback)
     .install();
 ```
 
+Note that Init/Reset callbacks in smashline-1 are both suited to be used with `on_start` in smashline-2.

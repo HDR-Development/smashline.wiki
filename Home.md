@@ -21,8 +21,8 @@ However, using Lua is a double-edged sword. Item ACMD (Animation Command, what c
 That's where smashline comes in, it enables the replacing of these ACMD scripts (and status scripts -- more on those later) without needing to know where in code they are located and without needing to manage your own function hooks, for example:
 ```rs
 Agent::new("mario")
-    .game_acmd("game_attacks4", mario_fsmash)
-    .effect_acmd("effect_attacks4", mario_fsmash_effect)
+    .game_acmd("game_attacks4", mario_fsmash, Priority::Default)
+    .effect_acmd("effect_attacks4", mario_fsmash_effect, Priority::Default)
     .install();
 ```
 

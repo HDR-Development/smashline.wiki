@@ -12,7 +12,7 @@ Guide:
 | Feature Name | Smashline 1 | Smashline 2 |
 |-|-|-|
 | Plugin Hot Reloading | :white_check_mark: | :white_check_mark: |
-| Priority-based script replacement | :white_check_mark: | :paperclip: |
+| Priority-based script replacement | :white_check_mark: | :white_check_mark: |
 | ACMD Asset Format | :x: | :white_check_mark: |
 | ACMD Function Replacements | :white_check_mark: | :white_check_mark: |
 | Status Function Replacements | :white_check_mark: | :white_check_mark: |
@@ -66,9 +66,9 @@ Migration:
 3. Replace the `smashline::install_acmd_scripts!(...)` with:
 ```rs
 Agent::new("mario")
-    .game_acmd("game_attacks4", mario_game_attacks4)
-    .effect_acmd("effect_attacks4", mario_effect_attacks4)
-    .game_acmd("game_attackairhi", mario_game_attackairhi)
+    .game_acmd("game_attacks4", mario_game_attacks4, Priority::Default)
+    .effect_acmd("effect_attacks4", mario_effect_attacks4, Priority::Default)
+    .game_acmd("game_attackairhi", mario_game_attackairhi, Priority::Default)
     .install();
 ```
 

@@ -50,7 +50,7 @@ pub unsafe extern "C" fn game_attackairn(fighter: &mut L2CAgentBase) {
 
 pub fn install() {
     Agent::new("mario")
-        .game_acmd("game_attackairn", game_attackairn)
+        .game_acmd("game_attackairn", game_attackairn, Priority::Default)
         .install();
 }
 ```

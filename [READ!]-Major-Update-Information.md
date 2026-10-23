@@ -60,17 +60,17 @@ update_weapon_count(
 
 Generally, due to how large this rework to weapon cloning was, it will be natural that some things may behave differently than before. I wanted to specifically note down a few instances of safeguards that have been added to this version:
 
-### You can no longer clone multiple of the same article onto a single fighter.
+### Cloning multiple of the same article onto a single fighter.
 This includes the following instances:
 - Cloning `WEAPON_KIND_MARIO_FIREBALL` onto Mario
 - Cloning `WEAPON_KIND_MARIO_FIREBALL` onto Sonic twice, with different names.
 
-This caused issues with how smashline handles the cloned weapon's params, and will be **_temporarily_** disallowed.
+This causes issues with how smashline handles the cloned weapon's params. Smashline will show a warning message.
 
-### You can no longer clone a weapon onto a fighter if the fighter has an article with the same name.
+### Cloning a weapon onto a fighter if the fighter has an article with the same name.
 Ex. Attemping to clone `WEAPON_KIND_LUIGI_FIREBALL` onto Mario, who already has an article called `fireball`.
 
-This caused issues with how smashline handles the cloned weapon's params, and will be **_temporarily_** disallowed.
+This causes issues with how smashline handles the cloned weapon's params. Smashline will show a warning message.
 
 ### Fighter or Weapon Vtable Functions
 

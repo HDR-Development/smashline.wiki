@@ -60,17 +60,17 @@ update_weapon_count(
 
 Generally, due to how large this rework to weapon cloning was, it will be natural that some things may behave differently than before. I wanted to specifically note down a few instances of safeguards that have been added to this version:
 
-### Cloning multiple of the same article onto a single fighter.
-This includes the following instances:
-- Cloning `WEAPON_KIND_MARIO_FIREBALL` onto Mario
-- Cloning `WEAPON_KIND_MARIO_FIREBALL` onto Sonic twice, with different names.
+### Using Original Code
+Setting `use_original_code` to `false` will now *disable* param remapping. This means it will be on the end user to rewrite all calls to the article's params manually.
 
-This causes issues with how smashline handles the cloned weapon's params. Smashline will now show a warning message.
+Conversely, setting `use_original_code` to `true` will now show a warning, depending on the situation:
+- Cloning multiple of the same article onto a single fighter.
+  - Ex. 1: Cloning `WEAPON_KIND_MARIO_FIREBALL` onto Mario, with `use_original_code` set to true.
+  - Ex. 2: Cloning `WEAPON_KIND_MARIO_FIREBALL` onto Sonic twice, with different names, with either having `use_original_code` set to true.
+- Cloning a weapon onto a fighter if the fighter has an article with the same name.
+  - Ex. Attemping to clone `WEAPON_KIND_LUIGI_FIREBALL` onto Mario, who already has an article called `fireball`.
 
-### Cloning a weapon onto a fighter if the fighter has an article with the same name.
-Ex. Attemping to clone `WEAPON_KIND_LUIGI_FIREBALL` onto Mario, who already has an article called `fireball`.
-
-This causes issues with how smashline handles the cloned weapon's params. Smashline will now show a warning message.
+This causes issues with how smashline handles the cloned weapon's params. It is not recommended to set `use_original_code` to true for publically released movesets for this reason.
 
 ### Fighter or Weapon Vtable Functions
 

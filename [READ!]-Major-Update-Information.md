@@ -65,12 +65,12 @@ This includes the following instances:
 - Cloning `WEAPON_KIND_MARIO_FIREBALL` onto Mario
 - Cloning `WEAPON_KIND_MARIO_FIREBALL` onto Sonic twice, with different names.
 
-This causes issues with how smashline handles the cloned weapon's params. Smashline will show a warning message.
+This causes issues with how smashline handles the cloned weapon's params. Smashline will now show a warning message.
 
 ### Cloning a weapon onto a fighter if the fighter has an article with the same name.
 Ex. Attemping to clone `WEAPON_KIND_LUIGI_FIREBALL` onto Mario, who already has an article called `fireball`.
 
-This causes issues with how smashline handles the cloned weapon's params. Smashline will show a warning message.
+This causes issues with how smashline handles the cloned weapon's params. Smashline will now show a warning message.
 
 ### Fighter or Weapon Vtable Functions
 

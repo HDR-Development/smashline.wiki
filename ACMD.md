@@ -6,6 +6,7 @@ ACMD scripts typically don't have any logic in them, their primary purpose is to
 
 An example ACMD script outline could look like:
 ```mermaid
+graph TD
 A[Script Start]-->B[Wait until frame 10]
 B-->C[Create 3 hitboxes]
 C-->D[Wait for 6 frames]
@@ -44,19 +45,19 @@ When an ACMD script gets interrupted, the coroutine gets cancelled, which in Lua
 ## Writing an ACMD Script
 In Rust, our modding programming language of choice, we write our ACMD scripts as functions, like this:
 ```rs
-pub unsafe extern "C" fn game_attackairn(fighter: &mut L2CAgentBase) {
+pub unsafe extern "C" fn game_attackairn(agent: &mut L2CAgentBase) {
     // Implementation
 }
 
 pub fn install() {
     Agent::new("mario")
-        .game_acmd("game_attackairn", game_attackairn, Priority::Default)
+        .acmd("game_attackairn", game_attackairn, Priority::Default)
         .install();
 }
 ```
 
 I'm not going to break down how functions work in programming languages, if you are that new to programming I'd recommend finding some beginner guides on YouTube or reading the Rust book (google it).
 
-We take a `fighter: &mut L2CAgentBase` into this function as it has all of the context required in order to execute nearly all actions required.
+We take a `agent: &mut L2CAgentBase` into this function as it has all of the context required in order to execute nearly all actions required.
 
 I omitted most of the actual script, but you can see plenty of script examples in open source mods or in the [dumped script repo](https://github.com/WuBoyTh/SSBU-Dumped-Scripts).

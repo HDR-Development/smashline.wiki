@@ -4,6 +4,8 @@ This page is meant to help inform users on what has changed. Please read the fol
 
 If your plugin doesn't touch anything listed below, there shouldn't be a need to update, but test for yourself first.
 
+Smashline now REQUIRES [ozone](https://github.com/WuBoytH/ozone/releases/latest) to run.
+
 ## Crashes
 ### clone_weapon
 

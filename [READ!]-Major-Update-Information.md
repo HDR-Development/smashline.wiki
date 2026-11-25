@@ -91,7 +91,7 @@ replace_fighter_vtable(
 ```
 
 ```rs
-replace_fighter_vtable(
+replace_weapon_vtable(
     *WEAPON_KIND_RICHTER_CROSS, // Weapon ID
     WeaponVtableSlot::WeaponOnAttackMask, // Vtable Slot
     richter_cross_on_hit as *const () as usize // Vtable Function, converted to usize
